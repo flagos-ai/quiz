@@ -192,14 +192,14 @@
   </div>
 
   <script>
-    // ========== 图片链接已换回 jsDelivr 标准直链 ==========
+    // 图片链接（jsDelivr）
     const characterImages = {
       master: 'https://cdn.jsdelivr.net/gh/chenzheng0809-gif/flagos-assets@main/flag-master.png',
       ranger: 'https://cdn.jsdelivr.net/gh/chenzheng0809-gif/flagos-assets@main/flag-ranger.png',
       apprentice: 'https://cdn.jsdelivr.net/gh/chenzheng0809-gif/flagos-assets@main/flag-apprentice.png'
     };
 
-    // ========== 中英文双语数据 ==========
+    // 双语数据（已删除NVIDIA，芯片架构选项改为5个，描述中替换为ARM、RISC-V AI）
     const i18n = {
       zh: {
         prizeTitle: '江湖奖赏', prizeLevel1: '一统江湖', prizeDetail1: '80-100分 · 万能插座等精美周边',
@@ -217,11 +217,11 @@
         retryBtn: '再战江湖',
         characters: [
           { role:'master', title:'一统江湖 · FlagOS盟主', mbti:'ROOT', desc:'深居FlagOS总舵，通晓编译器、训练框架与使能全链路。如隐世前辈般深不可测，一指便能将模型点化到任意芯片。此人言“兼容”，江湖便兼容。' },
-          { role:'ranger', title:'逍遥游侠 · 跨芯行者', mbti:'FORK', desc:'能在NVIDIA、NPU、GPGPU间自由迁移模型，左手算子库右手推理插件，洒脱如风。' },
+          { role:'ranger', title:'逍遥游侠 · 跨芯行者', mbti:'FORK', desc:'能在NPU、GPGPU、RISC-V AI、ARM间自由迁移模型，左手算子库右手推理插件，洒脱如风。' },
           { role:'apprentice', title:'无名小卒 · 算子学徒', mbti:'BUG', desc:'刚入山门的初学者，算子代码写一句报三句，常把Triton与LLVM念反，但勤读残卷，眼中已有光。' }
         ],
         masterDesc: '盟主已臻化境，已是FlagOS江湖登顶大宗师。通晓编译器，训练框架与使能全链路。如隐世前辈般深不可测，一指便能将模型点化到任意芯片。执掌ROOT权限，此人言“兼容”，江湖便兼容。',
-        rangerDesc: '能在NVIDIA、NPU、GPGPU间自由迁移模型，左手算子库右手推理插件，洒脱如风。',
+        rangerDesc: '能在NPU、GPGPU、RISC-V AI、ARM间自由迁移模型，左手算子库右手推理插件，洒脱如风。',
         apprenticeDesc: '刚入山门的初学者，算子代码写一句报三句，常把Triton与LLVM念反。但每日勤读残卷，眼神已渐有光。',
         rangerComment: '侠客这把钥匙扣刻着“FlagOS”，往后江湖也算有头有脸。下次武林大会怕要坐上位了。',
         apprenticeComment: '侠客别急，报错也是修为。<br>下次多看看FlagOS的修炼心法。',
@@ -236,10 +236,10 @@
           { id: 'exclude', type: 'single', question: 'FlagOS 技术栈 DAY 0 实现的大模型多芯适配不包括？', options: ['DeepSeek V4', 'Qwen3.6', 'MiniMax M2.7', 'MiniCPM-o4.5', 'GLM-5.1'], answer: 4 },
           { id: 14, type: 'single', question: 'FlagOS 应用场景不包括哪些领域？', options: ['大模型训推', '科学计算', '机器人端云协同', '自动驾驶'], answer: 3 },
           { id: 13, type: 'multiple', question: 'FlagOS 的核心组件包括以下哪些？', options: ['算子库 FlagGems', '统一 AI 编译器 FlagTree', '统一通信库 Flag CX', '并行训练训练推框架 FlagScale'], answer: [0,1,2,3] },
-          { id: 6, type: 'multiple', question: '以下关于 FlagGems 说法正确的是？', options: ['是基于 Triton 的高性能算子库', '已加入 PyTorch 基金会生态项目', '其包含的算子，支持多种 AI 芯片', '其算子数量已超过了 400+'], answer: [0,1,2,3] },
+          { id: 6, type: 'multiple', question: '以下关于 FlagGems 说法正确的是？', options: ['是基于 Triton 的高性能算子库', '已加入 PyTorch 基金会生态项目', '其包含的算子，支持多种 AI 芯片', '其算子数量已超过了 600+'], answer: [0,1,2,3] },
           { id: 10, type: 'multiple', question: 'FlagOS 发布的 12+ Skills 主要能解决以下哪些方面的问题？', options: ['模型适配与迁移', '算子生成与优化', '性能测试与调优', '容器配置与发布流程'], answer: [0,1,2,3] },
           { id: 7, type: 'multiple', question: '以下关于 FlagRelease 说法正确的是？', options: ['是开源大模型的跨芯迁移与统一发布平台', '致力于提升大模型应用的发布与交付效率', '支持 AI 应用的工程化部署与版本管理', '面向 10 家厂商的 12 款硬件发布了 70 + 个开源模型实例'], answer: [0,1,2,3] },
-          { id: 16, type: 'multiple', question: 'FlagOS 支持哪些芯片架构？', options: ['NVIDIA', 'NPU', 'GPGPU', 'RISC-V AI', 'DSA', 'ARM'], answer: [0,1,2,3,4,5] },
+          { id: 16, type: 'multiple', question: 'FlagOS 支持哪些芯片架构？', options: ['NPU', 'GPGPU', 'RISC-V AI', 'DSA', 'ARM'], answer: [0,1,2,3,4] },
           { id: 17, type: 'multiple', question: '以下哪些是 FlagOS 生态的合作伙伴类型？', options: ['芯片机构', '大模型机构', '云服务商', '操作系统'], answer: [0,1,2,3] }
         ]
       },
@@ -259,11 +259,11 @@
         retryBtn: 'Retry',
         characters: [
           { role:'master', title:'Master · FlagOS', mbti:'ROOT', desc:'Residing in FlagOS HQ, mastering compilers and enablement. As unfathomable as a hidden sage.' },
-          { role:'ranger', title:'Wanderer · Cross-Chip', mbti:'FORK', desc:'Freely migrating models across NVIDIA, NPU, GPGPU. Dual-Core Scholar.' },
+          { role:'ranger', title:'Wanderer · Cross-Chip', mbti:'FORK', desc:'Freely migrating models across NPU, GPGPU, RISC-V AI, ARM. Dual-Core Scholar.' },
           { role:'apprentice', title:'Novice · Apprentice', mbti:'BUG', desc:'One line, three errors. Confuses Triton with LLVM, yet diligently reads the manual.' }
         ],
         masterDesc: 'Mastered FlagOS. A grandmaster of compilers, training frameworks, and full enablement. One finger can transform models to any chip.',
-        rangerDesc: 'Freely migrating models across NVIDIA, NPU, GPGPU. Left hand operator library, right hand inference plugin.',
+        rangerDesc: 'Freely migrating models across NPU, GPGPU, RISC-V AI, ARM. Left hand operator library, right hand inference plugin.',
         apprenticeDesc: 'A beginner writing one line and getting three errors. Often confuses Triton with LLVM. Yet a light shines in their eyes.',
         rangerComment: '"This keychain is engraved with \'FlagOS\'. You are now someone of note in the jianghu."',
         apprenticeComment: '"Don\'t worry, errors are cultivation too.<br>Read FlagOS manuals more often."',
@@ -278,10 +278,10 @@
           { id: 'exclude', type: 'single', question: 'Day-0 multi-chip adaptation does NOT include?', options: ['DeepSeek V4', 'Qwen3.6', 'MiniMax M2.7', 'MiniCPM-o4.5', 'GLM-5.1'], answer: 4 },
           { id: 14, type: 'single', question: 'FlagOS scenarios do NOT include?', options: ['Training/Inference', 'Scientific computing', 'Cloud-edge robot', 'Autonomous driving'], answer: 3 },
           { id: 13, type: 'multiple', question: 'Core components of FlagOS?', options: ['FlagGems', 'FlagTree', 'Flag CX', 'FlagScale'], answer: [0,1,2,3] },
-          { id: 6, type: 'multiple', question: 'Which statements about FlagGems are correct?', options: ['Based on Triton', 'Joined PyTorch Ecosystem', 'Supports multiple AI chips', 'Has over 400 operators'], answer: [0,1,2,3] },
+          { id: 6, type: 'multiple', question: 'Which statements about FlagGems are correct?', options: ['Based on Triton', 'Joined PyTorch Ecosystem', 'Supports multiple AI chips', 'Has over 600 operators'], answer: [0,1,2,3] },
           { id: 10, type: 'multiple', question: '12+ Skills address which problems?', options: ['Model adaptation', 'Operator optimization', 'Performance tuning', 'Container release'], answer: [0,1,2,3] },
           { id: 7, type: 'multiple', question: 'Which statements about FlagRelease are correct?', options: ['Cross-chip migration platform', 'Improves delivery efficiency', 'Engineering deployment', '70+ models on 12 hardware'], answer: [0,1,2,3] },
-          { id: 16, type: 'multiple', question: 'FlagOS supports which chip architectures?', options: ['NVIDIA', 'NPU', 'GPGPU', 'RISC-V AI', 'DSA', 'ARM'], answer: [0,1,2,3,4,5] },
+          { id: 16, type: 'multiple', question: 'FlagOS supports which chip architectures?', options: ['NPU', 'GPGPU', 'RISC-V AI', 'DSA', 'ARM'], answer: [0,1,2,3,4] },
           { id: 17, type: 'multiple', question: 'Ecosystem partner types?', options: ['Chip orgs', 'Model orgs', 'Cloud providers', 'OS vendors'], answer: [0,1,2,3] }
         ]
       }
@@ -487,15 +487,7 @@
     }
 
     function nextQuestion(){
-      const q=quizQuestions[currentIndex];
-      let correct=false;
-      if(q.type==='single') correct=selectedOptions===q.answer;
-      else {
-        const sortedUser=[...selectedOptions].sort((a,b)=>a-b);
-        const sortedAns=[...q.answer].sort((a,b)=>a-b);
-        correct=JSON.stringify(sortedUser)===JSON.stringify(sortedAns);
-      }
-      if(correct) score+=10;
+      const q = quizQuestions[currentIndex];
       userAnswers[currentIndex] = { type: q.type, selected: selectedOptions };
       currentIndex++;
       if(currentIndex>=quizQuestions.length) finishQuiz();
@@ -562,6 +554,18 @@
     }
 
     function finishQuiz(){
+      score = 0;
+      for (let i = 0; i < quizQuestions.length; i++) {
+        const q = quizQuestions[i];
+        const ans = userAnswers[i];
+        if (!ans) continue;
+        if (q.type === 'single' && ans.selected === q.answer) score += 10;
+        else if (q.type === 'multiple') {
+          const sortedUser = [...ans.selected].sort((a,b)=>a-b);
+          const sortedAns = [...q.answer].sort((a,b)=>a-b);
+          if (JSON.stringify(sortedUser) === JSON.stringify(sortedAns)) score += 10;
+        }
+      }
       document.getElementById('progressFill').style.width='100%';
       lastScore = score;
       showScreen('resultScreen');
